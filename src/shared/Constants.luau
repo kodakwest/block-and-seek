@@ -1,0 +1,40 @@
+--!strict
+
+local Constants = {
+	-- Timing
+	HIDE_TIME = 30,
+	SEEK_TIME = 120,
+	INTERMISSION_TIME = 10,
+	LOBBY_COUNTDOWN_TIME = 5,
+
+	-- Players
+	MIN_PLAYERS = 2,
+	MAX_PLAYERS = 10,
+
+	-- Tagging
+	TAG_DISTANCE = 5,
+	TAG_CHECK_INTERVAL = 0.1,
+
+	-- Map
+	MAP_SIZE = 100,
+	NUM_HIDING_SPOTS_MIN = 8,
+	NUM_HIDING_SPOTS_MAX = 15,
+	JAIL_POSITION = Vector3.new(-50, 5, -50),
+	JAIL_SIZE = Vector3.new(20, 10, 20),
+	SPAWN_CLEARANCE = 10,
+
+	-- Scoring
+	POINTS_PER_TAG = 100,
+	SURVIVAL_BONUS = 500,
+	WIN_BONUS_SEEKER = 300,
+	WIN_BONUS_HIDER = 200,
+	LAST_HIDER_BONUS = 200,
+
+	-- Movement
+	DEFAULT_WALK_SPEED = 16,
+	DEFAULT_JUMP_POWER = 50,
+	SEEKER_WALK_SPEED = 18,
+	HIDER_WALK_SPEED = 16,
+}
+
+return Constants
